@@ -1,0 +1,9 @@
+# VS Code local settings
+.vscode/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Dependecies
+node_modules

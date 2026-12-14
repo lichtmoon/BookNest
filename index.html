@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="img/logo-book.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+      <div class="app-container">
+     
+
+          <aside class="sidebar">
+              <div class="logo">
+                <div>
+                <img src="img/logo-book.png" alt="">
+                </div>
+                <span>BookNest</span>
+              </div>
+
+              <nav class="sidebar-nav">
+                <a href="#discover" class="nav-btn active" data-page="discover">
+                  <i class="fa-solid fa-compass"></i>
+                  <span>Discover</span>
+                </a>
+
+                <a href="#readingList" class="nav-btn" data-page="readingList">
+                  <i class="fa-solid fa-book-open"></i>
+                  <span>My Reading List</span>
+                </a>
+
+                <a href="#statistics" class="nav-btn" data-page="statistics">
+                  <i class="fa-solid fa-chart-bar"></i>
+                  <span>Statistics</span>
+                </a>
+              </nav>
+          </aside>
+
+     
+
+
+        <main class="main-content">
+
+          <section class="discover-page pages" id="discover" data-page="discover">
+            <h2>Discover your next Favorite Book <span class="wand"><i class="fa-solid fa-wand-magic-sparkles"></i></span></h2>
+
+            <div class="search-bar-section">
+              <input type="text" placeholder="Discover your next favorite book" class="search-input">
+              <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <section class="home-page pages">
+              <div class="book-container-section">
+
+                
+              </div>
+            </section>
+
+            </section>
+
+            <section class="book-modal-overlay">
+             <div class="book-modal-details">
+               <header class="modal-header">
+                <h3>Book Details</h3>
+                <button class="close-modal">X</button>
+               </header>
+
+               <div class="line"></div>
+
+               <div class="modal-body">
+
+                  <div class="book-cover">
+                    <img src="img/logo-book.png" alt="" class="img-cover">
+                </div>
+
+                <div class="book-information">
+                  <h3 class="modal-book-title">Jose Rizal</h3>
+                  <p class="modal-book-author"><span>by: </span>Author</p>
+                  <p class="modal-publication-year"><span>Publication Year: </span></p>
+                  <p class="modal-description-year"><span>Description: </span>
+                    </p>
+                </div>
+               </div>
+
+
+                 <div class="modal-footer">
+              <button class="add-list-btn"> + Add to Reading List </button>
+            </div>
+            </div>
+
+            </section>
+
+
+
+          <section class="reading-list-page pages" id="readingList" data-page="readingList">
+                <div class="reading-list-header">
+                  <h2>Reading List Page</h2>
+                </div>
+          </section>
+
+          <section class="statistics-page pages" id="statistics" data-page="statistics">
+                 <div class="reading-list-header">
+                  <h2>Statistics Page</h2>
+                </div>
+          </section>
+
+        </main>
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script type="module" src="js/app.js"></script>
+  
+</body>
+</html>
